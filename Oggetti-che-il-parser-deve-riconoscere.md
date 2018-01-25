@@ -1,5 +1,16 @@
 //Seguendo le convenzioni dei programmatori uso // per i commenti mentre senza slash trovate gli esempi di "tag" che si trovano nelle pagine e che il parser deve riconoscere e "posizionare" nella mappa. 
- In grassetto ho scritto cosa troverà (deve trovare)il parser. 
+
+//l'obbiettivo del programma è quello di produrre uno strumento che permetta ad uno studente di studiare in modo facilitato. Soprattutto ai DSA, a chi è in difficoltà di lettoscrittura, non serve soltanto un lettore del testo, ma un traduttore del testo, dal testo al multimediale. Se ben formattate, ed arricchite, di video ed immagini, le pagine di wikiversiy, Vikida, wikipedia, possono diventare mappe per lo studio che organizzando i contenuti permettono una fruizione totalmente multimediale.
+
+//si potrebbe pensare ad alcuni step di sviluppo
+
+1) ottenere una mappa ben struttrata corredata di link, con le specifiche dei link, ad esempio il link ad un video potrebbe essere Video:Nome del video
+
+2) ottenere una mappa arrichita di tooltip e embeddare video ed immagini (thumbnail)
+
+3) aggiungere la possibilità di scaricare ed editare la mappa
+
+In grassetto ho scritto cosa troverà (deve trovare)il parser. 
 Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali caratteristiche (ed eventuali sviluppi) 
 
 //I "titoli" danno la struttura della mappa
@@ -28,7 +39,14 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 //Un eventuale tooltip potrebbe riportare il testo 
 
-Vi sono anche i sottoparagrafi con quattro ==== e credo anche con cinque =====
+Vi sono anche i sottoparagrafi con quattro 
+**====TitoloSottoparagrafo====**
+
+e credo anche con cinque
+
+**=====TitoloSottoSottoParagrafo=====**
+
+
 
 **`[[Wikilink|Testo]]`**
 
@@ -59,9 +77,13 @@ https://it.wikiversity.org/wiki/Contare_con_i_numeri_naturali_(scuola_media)#/me
 che poi se clikkata apre il file origina https://commons.wikimedia.org/wiki/Immagine.XXX
 
 
-{{vk|Link|Testo}}
+**`{{vk|Link a Vikidia|Testo}}`**
 
-//segue....
+//Questo tipo di link esistono al momento solo su it.wikiversity.org e puntano verso it.vikidia.org, fanno parte del progetto di studio degli studenti delle medie. Su Wikiversity ci sono delle lezioni mentre su Vikidia vi sono spiegate le parole ed i concetti usati nelle lezioni, di fatto una wikipedia più adatta agli studenti delle medie e delle primarie.
+
+//Il link risultante è https://it.vikidia.org/wiki/link_a_vikidia   
+
+<!-- //da qui in avantisegue....
 
 {{vk|Link|Testo}}
 {{YouTube|autore=lezionidimate|minuto =|secondo =|accesso  =|id = Rz1dncFdW9k|titolo = L'insieme dei numeri Naturali (N)|data =}}
@@ -89,4 +111,4 @@ che poi se clikkata apre il file origina https://commons.wikimedia.org/wiki/Imma
 	$ytLinkData = '|data =';
 	$ytLinkEnd = '}}';	
         $noteLinkStart = '<ref>https:';
-	$noteLinkEnd = '</ref>';
+	$noteLinkEnd = '</ref>';-->
