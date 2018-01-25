@@ -30,11 +30,11 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 Vi sono anche i sottoparagrafi con quattro ==== e credo anche con cinque =====
 
-**[[Wikilink|Testo]]**
+**`[[Wikilink|Testo]]`**
 
-//Sono link interni alle piattaforme, rimandano alle pagine di wikiversità, wikipedia, wikisource, etc etc, Vikidia è wesclusa non essendo un progetto wikimedia
+//Sono link interni alle piattaforme, rimandano alle pagine di wikiversità, wikipedia, wikisource, etc etc, Vikidia è esclusa non essendo un progetto wikimedia
 
-//Devono essere clikkabili e in wikimindmap hanno la funzione, le due freccie verdi, di poter generare una nuova mappa suella quale sono il nodo capostipite (funzione non indispensabile)
+//Devono essere clikkabili e in wikimindmap hanno la funzionecompaiono due freccie verdi rincorrentesi, clikkandoci sopra generano una nuova mappa nella quale il Wikilink diventa il nodo capostipite (funzione non indispensabile)
 
 //Sono figli dei capitoli o dei paragrafi in cui sono presenti, possono comparire più volte sulla mappa, il link assoluto è https://it.wikipedia.org/wiki/Wikilink oppure https://it.wikiversity.org/wiki/Wikilink, non so come wikimindmap attuale ricostruisca il link corretto
 
