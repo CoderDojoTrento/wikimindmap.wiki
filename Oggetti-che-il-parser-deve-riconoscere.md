@@ -6,19 +6,19 @@
 
 //Deve essere il nodo principale il link è https://it.wikiversity.org/wiki/Titolo_Pagina 
 
-=Titolo Pagina= 
+**=Titolo Pagina= **
 
 //titoli dei capitoli. E' compreso tra "==" Devono essere i nodi figli, sarebbe bello se fossero linkati ai loro capitoli 
 
 //Ce ne saranno molti i loro link saranno https://it.wikiversity.org/wiki/Titolo_Pagina#Titolo_Capitolo
 
-==Titolo Capitolo== 
+**==Titolo Capitolo==** 
 
 //titoli dei paragrafi. E' compreso tra "===" Devono essere i nodi nipoti, sarebbe bello se fossero linkati ai loro capitoli 
 
 //Ce ne saranno molti i loro link saranno https://it.wikiversity.org/wiki/Titolo_Pagina#Titolo_Paragrafo
 
-===Titolo Paragrafo===
+**===Titolo Paragrafo===**
 
 //segue....
 [[File:NumeriConfrontoQuadretti 02.png|350px|thumb|sinistra|Retta numeri naturali]]
