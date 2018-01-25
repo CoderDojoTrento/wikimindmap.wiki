@@ -34,18 +34,33 @@ Vi sono anche i sottoparagrafi con quattro ==== e credo anche con cinque =====
 
 //Sono link interni alle piattaforme, rimandano alle pagine di wikiversità, wikipedia, wikisource, etc etc, Vikidia è esclusa non essendo un progetto wikimedia
 
-//Devono essere clikkabili e in wikimindmap hanno la funzionecompaiono due freccie verdi rincorrentesi, clikkandoci sopra generano una nuova mappa nella quale il Wikilink diventa il nodo capostipite (funzione non indispensabile)
+//Devono essere clikkabili e portare alla pagina collegata, nel wikimindmap attuale con flash compaiono due freccie verdi rincorrentesi, clikkandoci sopra generano una nuova mappa nella quale il Wikilink diventa il nodo capostipite (funzione non indispensabile)
 
-//Sono figli dei capitoli o dei paragrafi in cui sono presenti, possono comparire più volte sulla mappa, il link assoluto è https://it.wikipedia.org/wiki/Wikilink oppure https://it.wikiversity.org/wiki/Wikilink, non so come wikimindmap attuale ricostruisca il link corretto
+//Sono figli dei capitoli o dei paragrafi in cui sono presenti, possono comparire più volte sulla mappa, poichè potrebbero essere linkati in paragrafi diversi, il link assoluto è https://it.wikipedia.org/wiki/Wikilink oppure https://it.wikiversity.org/wiki/Wikilink, non so come wikimindmap attuale ricostruisca il link corretto
 
 //un eventuale tooltip potrebbe riportare il testo fino al primo titolo di capitolo (introduttivo, sempre presente se la pagina è ben formattata, oppure una thumbnail della pagina)
 
 **[http://linkesterno NomeClikkabile]**
 **[https://linkesterno NomeClikkabile]]**
-//Link a pagine esterne sia http che https (il parser di wikimindmap adesso non riconosce gli https), mi pare che potrebbero presentarsi dei link anche senza parentesi quadre
+forse anche semplicente senza []
+
+//Link a pagine esterne sia http che https (il parser del wikimindmap attuale non riconosce gli https), mi pare che potrebbero presentarsi dei link anche senza parentesi quadre
+
+//devono semplicemnte essere clikkabili
+
+[[File:Immagine.XXX|xxxpx|thumb|posizione|TestoDidascalia]]
+
+//Immagine embeddata da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, piccolo però, ma va anche molto bene una specificazione Immagine:Immagine.XXX
+
+//Il link dell'immagine a tutto schermo è questo 
+https://it.wikiversity.org/wiki/Contare_con_i_numeri_naturali_(scuola_media)#/media/Immagine.XXX 
+che poi se clikkata apre il file origina https://commons.wikimedia.org/wiki/Immagine.XXX
+
+
+{{vk|Link|Testo}}
 
 //segue....
-[[File:NumeriConfrontoQuadretti 02.png|350px|thumb|sinistra|Retta numeri naturali]]
+
 {{vk|Link|Testo}}
 {{YouTube|autore=lezionidimate|minuto =|secondo =|accesso  =|id = Rz1dncFdW9k|titolo = L'insieme dei numeri Naturali (N)|data =}}
 <ref name="NumeroPiuGrande">Si parla tanto di me, La gara di matematica, citata anche in: Io sono il numero 1</ref>
