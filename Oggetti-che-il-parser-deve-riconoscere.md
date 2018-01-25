@@ -41,14 +41,16 @@ Vi sono anche i sottoparagrafi con quattro ==== e credo anche con cinque =====
 //un eventuale tooltip potrebbe riportare il testo fino al primo titolo di capitolo (introduttivo, sempre presente se la pagina è ben formattata, oppure una thumbnail della pagina)
 
 **[http://linkesterno NomeClikkabile]**
-**[https://linkesterno NomeClikkabile]]**
+
+**[https://linkesterno NomeClikkabile]**
+
 forse anche semplicente senza []
 
 //Link a pagine esterne sia http che https (il parser del wikimindmap attuale non riconosce gli https), mi pare che potrebbero presentarsi dei link anche senza parentesi quadre
 
 //devono semplicemnte essere clikkabili
 
-[[File:Immagine.XXX|xxxpx|thumb|posizione|TestoDidascalia]]
+**`[[File:Immagine.XXX|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
 //Immagine embeddata da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, piccolo però, ma va anche molto bene una specificazione Immagine:Immagine.XXX
 
