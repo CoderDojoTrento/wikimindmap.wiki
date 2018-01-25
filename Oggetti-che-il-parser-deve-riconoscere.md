@@ -6,7 +6,7 @@
 
 //Deve essere il nodo principale il link è https://it.wikiversity.org/wiki/Titolo_Pagina 
 
-** =Titolo Pagina= **
+**=Titolo Pagina=**
 
 //titoli dei capitoli. E' compreso tra "==" Devono essere i nodi figli, sarebbe bello se fossero linkati ai loro capitoli 
 
