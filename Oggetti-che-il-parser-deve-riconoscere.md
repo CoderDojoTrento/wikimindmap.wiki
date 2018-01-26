@@ -1,6 +1,9 @@
+# Prologo
 //Seguendo le convenzioni dei programmatori uso // per i commenti mentre senza slash trovate gli esempi di "tag" che si trovano nelle pagine e che il parser deve riconoscere e "posizionare" nella mappa. 
 
 //l'obbiettivo del programma è quello di produrre uno strumento che permetta ad uno studente di studiare in modo facilitato. Soprattutto ai DSA, a chi è in difficoltà di lettoscrittura, non serve soltanto un lettore del testo, ma un traduttore del testo, dal testo al multimediale. Se ben formattate, ed arricchite, di video ed immagini, le pagine di wikiversiy, Vikida, wikipedia, possono diventare mappe per lo studio che organizzando i contenuti permettono una fruizione totalmente multimediale.
+
+//qui http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php trovate la verione di wikimindmap modificata da me (getpages.php) che tiene in parte conto delle cose che scrivo qui sotto
 
 //si potrebbe pensare ad alcuni step di sviluppo
 
@@ -15,7 +18,7 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 //I "titoli" danno la struttura della mappa
 
-**=NomePagina=**
+# **=NomePagina=**
 
 //Nomedella pagina. E' compreso tra "="
 
@@ -23,7 +26,7 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 //un eventuale tooltip potrebbe riportare il testo fino al primo titolo di capitolo (introduttivo, sempre presente se la pagina è ben formattata, oppure una thumbnail della pagina)
 
-**==Titolo Capitolo==** 
+# **==Titolo Capitolo==** 
 
 //titoli dei capitoli. E' compreso tra "==" Devono essere i nodi figli, sarebbe bello se fossero linkati ai loro capitoli 
 
@@ -31,7 +34,7 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 //Un eventuale tooltip potrebbe riportare il testo 
 
-**===Titolo Paragrafo===**
+# **===Titolo Paragrafo===**
 
 //titoli dei paragrafi. E' compreso tra "===" Devono essere i nodi nipoti, sarebbe bello se fossero linkati ai loro capitoli 
 
@@ -39,12 +42,13 @@ Poi nel commento dove, secondo me, lo deve mettere nella mappa e con quali carat
 
 //Un eventuale tooltip potrebbe riportare il testo 
 
-Vi sono anche i sottoparagrafi con quattro 
-**====TitoloSottoparagrafo====**
+Vi sono anche i sottoparagrafi con quattro uguale
 
-e credo anche con cinque
+# **====TitoloSottoparagrafo====**
 
-**=====TitoloSottoSottoParagrafo=====**
+e credo anche con cinque uguale
+
+# **=====TitoloSottoSottoParagrafo=====**
 
 
 
@@ -62,28 +66,36 @@ e credo anche con cinque
 
 **[https://linkesterno NomeClikkabile]**
 
-forse anche semplicente senza []
+forse anche semplicente senza parentesi quadrate[ ]
 
 //Link a pagine esterne sia http che https (il parser del wikimindmap attuale non riconosce gli https), mi pare che potrebbero presentarsi dei link anche senza parentesi quadre
 
 //devono semplicemnte essere clikkabili
-
-**`[[File:Immagine.XXX|xxxpx|thumb|posizione|TestoDidascalia]]`**
-
-//Immagine embeddata da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, piccolo però, ma va anche molto bene una specificazione Immagine:Immagine.XXX
-
-//Il link dell'immagine a tutto schermo è questo 
-https://it.wikiversity.org/wiki/Contare_con_i_numeri_naturali_(scuola_media)#/media/Immagine.XXX 
-che poi se clikkata apre il file origina https://commons.wikimedia.org/wiki/Immagine.XXX
-
 
 **`{{vk|Link a Vikidia|Testo}}`**
 
 //Questo tipo di link esistono al momento solo su it.wikiversity.org e puntano verso it.vikidia.org, fanno parte del progetto di studio degli studenti delle medie. Su Wikiversity ci sono delle lezioni mentre su Vikidia vi sono spiegate le parole ed i concetti usati nelle lezioni, di fatto una wikipedia più adatta agli studenti delle medie e delle primarie.
 
 //Il link risultante è https://it.vikidia.org/wiki/link_a_vikidia   
+**`[[File:Immagine.png|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
-<!-- //da qui in avantisegue....
+**`[[File:Immagine.jpg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+
+**`[[File:Immagine.svg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+
+//Immagine da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene una specificazione `Immagine:Immagine.***`
+
+//Il link dell'immagine a tutto schermo è questo 
+https://it.wikiversity.org/wiki/NomePaginaContare_con_i_numeri_naturali_(scuola_media)#/media/Immagine.XXX 
+che poi se clikkata apre il file originale `https://commons.wikimedia.org/wiki/Immagine.***`
+
+**`[[File:video.ovg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+
+////Video da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene una specificazione `Video:Video.***` come già ho fatto su http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php
+
+
+
+<!-- //da qui in avanti segue....
 
 {{vk|Link|Testo}}
 {{YouTube|autore=lezionidimate|minuto =|secondo =|accesso  =|id = Rz1dncFdW9k|titolo = L'insieme dei numeri Naturali (N)|data =}}
