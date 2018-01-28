@@ -99,7 +99,7 @@ che poi se clikkata apre il file originale `https://commons.wikimedia.org/wiki/I
 
 
 
-# **`<ref name="NumeroPiuGrande">Nota a piè pagina che può essere un link</ref>`**
+# **`<ref name="NomeNota"> Nota a piè pagina che può essere un link</ref>`**
 
         $catStart     = '{';
 	$catEnd 	  = '}';
