@@ -52,7 +52,7 @@ e credo anche con cinque uguale
 
 
 
-**`[[Wikilink|Testo]]`**
+# **`[[Wikilink|Testo]]`**
 
 //Sono link interni alle piattaforme, rimandano alle pagine di wikiversità, wikipedia, wikisource, etc etc, Vikidia è esclusa non essendo un progetto wikimedia
 
@@ -62,9 +62,9 @@ e credo anche con cinque uguale
 
 //un eventuale tooltip potrebbe riportare il testo fino al primo titolo di capitolo (introduttivo, sempre presente se la pagina è ben formattata, oppure una thumbnail della pagina)
 
-**[http://linkesterno NomeClikkabile]**
+# **[http://linkesterno NomeClikkabile]**
 
-**[https://linkesterno NomeClikkabile]**
+# **[https://linkesterno NomeClikkabile]**
 
 forse anche semplicente senza parentesi quadrate[ ]
 
@@ -72,34 +72,34 @@ forse anche semplicente senza parentesi quadrate[ ]
 
 //devono semplicemnte essere clikkabili
 
-**`{{vk|Link a Vikidia|Testo}}`**
+# **`{{vk|Link a Vikidia|Testo}}`**
 
 //Questo tipo di link esistono al momento solo su it.wikiversity.org e puntano verso it.vikidia.org, fanno parte del progetto di studio degli studenti delle medie. Su Wikiversity ci sono delle lezioni mentre su Vikidia vi sono spiegate le parole ed i concetti usati nelle lezioni, di fatto una wikipedia più adatta agli studenti delle medie e delle primarie.
 
 //Il link risultante è https://it.vikidia.org/wiki/link_a_vikidia   
-**`[[File:Immagine.png|xxxpx|thumb|posizione|TestoDidascalia]]`**
+# **`[[File:Immagine.png|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
-**`[[File:Immagine.jpg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+# **`[[File:Immagine.jpg|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
-**`[[File:Immagine.svg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+# **`[[File:Immagine.svg|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
-//Immagine da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene una specificazione `Immagine:Immagine.***`
+//Immagine da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene un link di testo del tipo `Immagine:TestoDidascalia`
 
 //Il link dell'immagine a tutto schermo è questo 
 https://it.wikiversity.org/wiki/NomePaginaContare_con_i_numeri_naturali_(scuola_media)#/media/Immagine.XXX 
 che poi se clikkata apre il file originale `https://commons.wikimedia.org/wiki/Immagine.***`
 
-**`[[File:video.ovg|xxxpx|thumb|posizione|TestoDidascalia]]`**
+# **`[[File:video.ovg|xxxpx|thumb|posizione|TestoDidascalia]]`**
 
-////Video da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene una specificazione `Video:Video.***` come già ho fatto su http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php
+//Video da wikimedia commons, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene un link di testo del tipo `Video:TestoDidascalia` come già ho fatto su http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php
+
+# **{{YouTube|autore=|minuto =|secondo =|accesso  =|id = XXXXXXX|titolo = YYYYYYY|data =}}**
+
+//Video su Youtube, sarebbe molto bello se apparisse un thumbnail, ma va anche molto bene un link di testo del tipo `Video:YYYYYYY` come già ho fatto su http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php
 
 
 
-<!-- //da qui in avanti segue....
-
-{{vk|Link|Testo}}
-{{YouTube|autore=lezionidimate|minuto =|secondo =|accesso  =|id = Rz1dncFdW9k|titolo = L'insieme dei numeri Naturali (N)|data =}}
-<ref name="NumeroPiuGrande">Si parla tanto di me, La gara di matematica, citata anche in: Io sono il numero 1</ref>
+# **<ref name="NumeroPiuGrande">Nota a piè pagina che può essere un link</ref>**
 
         $catStart     = '{';
 	$catEnd 	  = '}';
