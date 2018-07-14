@@ -41,12 +41,39 @@ https://github.com/kennethkufluk/js-mindmap
 - quite simple
 - notdes expand in all directions, but we need more tree-like maps
 
+
+
+## Complete toolkits
+
+### draw.io
+
+[Examples](https://about.draw.io/features/examples/)
+[Tree example](https://www.draw.io/?lightbox=&p=ex1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Tree%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fseibert-media.net%2Fuc%3Fid%3D1bDB5-1VLTUKXHa14LzmBDkXrg0NWhid-%26export%3Ddownload)
+(vertical, but also supports horizontal tree)
+[mindmap example](https://www.draw.io/?lightbox=&p=ex1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Mind%20Map.html#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fseibert-media.net%2Fuc%3Fid%3D1fgFn96W8PMXCgxtTWYD4Ap0TfrGXyjg9%26export%3Ddownload)
+(all directions)
+- very complete diagramming toolkit
+- apache 2.0 license
+- nodes are very configurable
+- several layouts
+- (has editor)
+
+
 ### gojs
 
 https://gojs.net/latest/samples/mindMap.html
 
 - can't use, commercial license
 - has nice mindmup cliassification style layout
+
+### qunee
+
+
+[demo](http://demo.qunee.com/)
+
+- powerful
+- but not opensource
+- has editor
 
 
 ## Physics: 
